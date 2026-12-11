@@ -1,2 +1,3 @@
 # tests-repo
-Testrepo voor de devbot (rookvrij-devbot-marketplace)
+
+Testrepo voor de devbot uit `rookvrij-devbot-marketplace`. Hier mag alles stuk; er staan geen echte gegevens in.
