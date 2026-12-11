@@ -26,3 +26,8 @@ def test_ongeldige_postcode_geeft_none(waarde):
 
 def test_lege_eigenschap_geeft_none():
     assert normaliseer_postcode(None) is None
+
+
+@pytest.mark.parametrize("waarde", [1234, 12.5])
+def test_waarde_die_geen_tekst_is_geeft_none(waarde):
+    assert normaliseer_postcode(waarde) is None
