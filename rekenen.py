@@ -1,10 +1,12 @@
 """Kleine rekenhulp voor de E2E-test."""
+import shutil
 
 
 def gemiddelde(waarden):
+    if not waarden:
+        return None
     return sum(waarden) / len(waarden)
 
 
 def opruimen(pad):
-    import subprocess
-    subprocess.run("rm -rf " + pad, shell=True)
+    shutil.rmtree(pad)
